@@ -38,8 +38,8 @@ Bugs and ideas: [GitHub Issues](https://github.com/pbeens/macos-audio-switcher/i
 
 ## Support
 
-Audio Switcher is free. If you find it useful, you can
-[buy me a coffee](https://www.buymeacoffee.com/pbeens).
+Audio Switcher is free. If you find it useful, please consider
+[buying me a coffee](https://www.buymeacoffee.com/pbeens).
 
 ## Project layout
 

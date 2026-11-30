@@ -2,6 +2,12 @@
 
 Reverse-chronological log of program-related user prompts. Paraphrased, not a transcript.
 
+## 2026-11-30T09:00
+- **Goal:** Soften donation wording and close out v1 tasks.
+- **Summary:** User asked to replace the blunt "you can buy me a coffee" wording with "consider buying me a coffee", and confirmed all v1 tasks are done and the app works well, so the task list's current focus should be updated.
+- **Host:** m4-mini
+- **Agent:** Claude Code
+
 ## 2026-11-29T22:35
 - **Goal:** Add release notes file.
 - **Summary:** User asked for the conventional release-notes file to be included in the project (a changelog).
