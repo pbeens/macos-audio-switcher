@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audio Switcher for macOS</title>
+  <meta name="description" content="A free, open-source menu bar app that switches between two audio outputs with one click.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="images/app-icon.png">
+</head>
+<body>
+  <header>
+    <img class="app-icon" src="images/app-icon.png" alt="" width="128" height="128">
+    <h1>Audio Switcher</h1>
+    <p class="tagline">Switch between two audio outputs from the macOS menu bar with one click.</p>
+    <p><a class="button" href="https://github.com/pbeens/macos-audio-switcher/releases/latest">Download the latest release</a></p>
+    <p class="small">Free and open source · Apple Silicon · macOS 11 Big Sur or later</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>How it works</h2>
+      <ul>
+        <li><strong>Left-click</strong> the menu bar icon to toggle between your two chosen outputs (for example, USB audio and headphones).</li>
+        <li><strong>Right-click</strong> (or Control-click) the icon to choose your two outputs and turn on <strong>Launch at Login</strong>.</li>
+      </ul>
+
+      <h3>The menu bar icon</h3>
+      <p>The icon changes to show where your sound is going. Hover over it to see the device name.</p>
+      <div class="icon-row">
+        <figure>
+          <img class="glyph" src="images/icon-headphones.png" alt="Headphones icon" width="20" height="19">
+          <figcaption>Headphones, AirPods, or a headset</figcaption>
+        </figure>
+        <figure>
+          <img class="glyph" src="images/icon-speaker.png" alt="Speaker icon" width="23" height="16">
+          <figcaption>Speakers or any other output</figcaption>
+        </figure>
+      </div>
+
+      <h3>First-time setup</h3>
+      <ol>
+        <li>Right-click the icon and pick a device under <strong>First Output</strong> and <strong>Second Output</strong>.</li>
+        <li>From then on, a single left-click switches between them.</li>
+      </ol>
+      <figure class="screenshot">
+        <img src="images/right-click-menu.png" alt="Audio Switcher's right-click menu, showing the current output, a Switch item, First and Second Output choices, Launch at Login, and links" width="340" height="294">
+        <figcaption>The right-click menu</figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h2>Install</h2>
+      <ol>
+        <li>Download the <code>.dmg</code> from the <a href="https://github.com/pbeens/macos-audio-switcher/releases/latest">Releases page</a>.</li>
+        <li>Open it and drag <strong>Audio Switcher</strong> into <strong>Applications</strong>.</li>
+        <li>Open the app. macOS will warn that it can't verify the developer, because the app isn't notarized by Apple.</li>
+        <li>Go to <strong>System Settings → Privacy &amp; Security</strong>, scroll down, and click <strong>Open Anyway</strong>. You only need to do this once.</li>
+      </ol>
+      <p class="small">Alternative for Terminal users: <code>xattr -dr com.apple.quarantine "/Applications/Audio Switcher.app"</code></p>
+      <p class="small">Prefer to build it yourself? The <a href="https://github.com/pbeens/macos-audio-switcher">source code</a> is on GitHub.</p>
+    </section>
+
+    <section>
+      <h2>Problems or ideas?</h2>
+      <p>Please open an issue on the <a href="https://github.com/pbeens/macos-audio-switcher/issues">GitHub Issues page</a>.</p>
+    </section>
+
+    <section class="coffee">
+      <h2>Support</h2>
+      <p>Audio Switcher is free. If it saves you a trip into System Settings, you can buy me a coffee.</p>
+      <a href="https://www.buymeacoffee.com/pbeens" target="_blank" rel="noopener">
+        <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" width="217" height="60">
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <p class="small">MIT License · <a href="https://github.com/pbeens/macos-audio-switcher">GitHub</a></p>
+  </footer>
+</body>
+</html>
