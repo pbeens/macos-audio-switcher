@@ -1,8 +1,10 @@
 # Tasks
 
 ## Current Focus
-v1.0.0 is released and working well. No active work. Add new tasks here when the
-next change (bug report, feature request, or release) starts.
+v1.0.0 is released and working well. No active work.
+
+## Design Standard
+- Site follows `DESIGN.md` revision `alpha` (adopted 2026-11-30). Exceptions: `DESIGN.local.md`.
 
 ## Next Tasks
 - None right now.
@@ -11,6 +13,8 @@ next change (bug report, feature request, or release) starts.
 - None right now.
 
 ## Recently Completed
+- 2026-11-30: Site redesigned to `DESIGN.md` (alpha): new tokens/fonts, header with nav, theme toggle and
+  Buy Me a Coffee link, hero with version/platform tags. Verified light/dark, 375/768/1280px, toggle state and storage.
 - 2026-11-30: v1.0.0 tested hands-on (menu bar UI, Launch at Login, `.dmg` install), published as a
   GitHub Release, and GitHub Pages enabled from `/docs`. Donation wording softened in README and site.
 - 2026-11-29: Added `CHANGELOG.md` with the 1.0.0 entry.

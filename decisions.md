@@ -3,6 +3,16 @@
 Dated record of consequential project decisions. Newest first. Current code and
 newer explicit instructions take precedence over stale entries.
 
+## 2026-11-30 — Adopt the Peter Beens Website Standard (`DESIGN.md`)
+- **Decision:** The site follows `DESIGN.md` (version `alpha`) as a software/product site: warm paper/charcoal/clay
+  tokens, Space Grotesk, light/dark toggle with saved preference, compact Buy Me a Coffee link in the header.
+  Styles moved to `docs/assets/css/site.css`; theme logic in `docs/assets/js/theme.js`.
+- **Context:** Keeps all of the user's sites visually related and maintainable to one standard.
+- **Alternatives:** Keep the original blue, system-font page; inline the CSS/JS in `index.html`.
+- **Details:** Space Grotesk loads from Google Fonts (system font fallback). The yellow Buy Me a Coffee image was
+  replaced by an on-palette icon + text link. The app icon's gradient is a documented exception in `DESIGN.local.md`.
+- **Revisit if:** `DESIGN.md` changes materially, or the site needs to avoid third-party font requests.
+
 ## 2026-11-29 — Launch at login: SMAppService on 13+, LaunchAgent on 11–12
 - **Decision:** Use `SMAppService.mainApp` on macOS 13+; on 11–12 write `~/Library/LaunchAgents/io.github.pbeens.audioswitcher.launcher.plist` that runs `open` on the app.
 - **Context:** `SMAppService` is macOS 13+; the older `SMLoginItemSetEnabled` needs a separate helper app bundle.

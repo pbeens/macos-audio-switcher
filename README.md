@@ -39,7 +39,7 @@ Bugs and ideas: [GitHub Issues](https://github.com/pbeens/macos-audio-switcher/i
 ## Support
 
 Audio Switcher is free. If you find it useful, please consider
-[buying me a coffee](https://www.buymeacoffee.com/pbeens).
+[buying me a coffee](https://buymeacoffee.com/pbeens).
 
 ## Project layout
 
@@ -51,6 +51,7 @@ Audio Switcher is free. If you find it useful, please consider
 | [`exports/`](exports/README.md) | Build output (git-ignored) |
 | [`docs/`](docs/README.md) | Website (GitHub Pages) |
 | [`CHANGELOG.md`](CHANGELOG.md) | Release notes |
+| [`DESIGN.md`](DESIGN.md) · [`DESIGN.local.md`](DESIGN.local.md) | Website design standard and this site's exceptions |
 | [`AGENTS.md`](AGENTS.md) | Instructions for contributors and AI agents |
 | [`tasks.md`](tasks.md) · [`decisions.md`](decisions.md) · [`prompts.md`](prompts.md) | Work tracking |
 

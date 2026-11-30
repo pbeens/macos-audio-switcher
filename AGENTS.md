@@ -24,6 +24,8 @@ pick the two devices. Distributed as donationware (Buy Me a Coffee: `pbeens`).
 | `scripts/` | Build and packaging utilities (`build-app.sh`) |
 | `exports/` | Built `.app`/`.dmg` (git-ignored, disposable) |
 | `docs/` | Hand-written GitHub Pages site (source, not generated) |
+| `DESIGN.md` | Shared Peter Beens Website Standard (canonical; do not edit without approval) |
+| `DESIGN.local.md` | Site-specific exceptions to `DESIGN.md` |
 | `CHANGELOG.md` | User-facing release notes (Keep a Changelog format) |
 | `tasks.md` | Active plan and next steps |
 | `decisions.md` | Dated record of consequential decisions |
@@ -49,11 +51,17 @@ pick the two devices. Distributed as donationware (Buy Me a Coffee: `pbeens`).
 - Build: `scripts/build-app.sh` is the single entry point; verify with a clean
   build before declaring work done.
 - Version numbers live in `packaging/Info.plist`. On each release, add a
-  dated entry for the new version at the top of `CHANGELOG.md`.
+  dated entry for the new version at the top of `CHANGELOG.md` and update the
+  version tag in `docs/index.html`.
 - Folder and file names: lowercase kebab-case, except where Swift/SwiftPM
   conventions require otherwise (`Sources/`, `Package.swift`, type names).
-- Website: plain HTML/CSS only, no build step, no external JS frameworks.
-  Screenshots go in `docs/images/`. Edit `docs/` directly (see `decisions.md`).
+- Website: follows `DESIGN.md` (software/product site, standalone HTML). Before any
+  site UI change, read `DESIGN.md`, then `DESIGN.local.md`, and follow its agent workflow
+  (verify light/dark, mobile, keyboard, focus). Styles live in `docs/assets/css/site.css`,
+  theme toggle in `docs/assets/js/theme.js`; plain HTML/CSS/vanilla JS, no build step,
+  no frameworks. Screenshots go in `docs/images/`. Edit `docs/` directly (see `decisions.md`).
+- Do not edit `DESIGN.md` unless the user approves a change to the shared standard;
+  record site-specific deviations in `DESIGN.local.md` instead.
 - Every organizational folder has a `README.md`; update it when its role changes.
 - When adding or changing a document, update the nearest README/index link in the
   same change. Use relative links; no orphan documents.

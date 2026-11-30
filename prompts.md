@@ -2,6 +2,13 @@
 
 Reverse-chronological log of program-related user prompts. Paraphrased, not a transcript.
 
+## 2026-11-30T10:00
+- **Goal:** Apply the shared website design standard.
+- **Summary:** User added `DESIGN.md`, a personal design standard for making all their sites consistent, and asked to apply it to this project's site and update the agentic files to reference it.
+- **Host:** m4-mini
+- **Agent:** Claude Code
+- **Technical context:** Standalone HTML site; created `docs/assets/css/site.css` and `docs/assets/js/theme.js`, plus `DESIGN.local.md` for the app-icon exception.
+
 ## 2026-11-30T09:00
 - **Goal:** Soften donation wording and close out v1 tasks.
 - **Summary:** User asked to replace the blunt "you can buy me a coffee" wording with "consider buying me a coffee", and confirmed all v1 tasks are done and the app works well, so the task list's current focus should be updated.
