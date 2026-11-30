@@ -24,6 +24,7 @@ pick the two devices. Distributed as donationware (Buy Me a Coffee: `pbeens`).
 | `scripts/` | Build and packaging utilities (`build-app.sh`) |
 | `exports/` | Built `.app`/`.dmg` (git-ignored, disposable) |
 | `docs/` | Hand-written GitHub Pages site (source, not generated) |
+| `CHANGELOG.md` | User-facing release notes (Keep a Changelog format) |
 | `tasks.md` | Active plan and next steps |
 | `decisions.md` | Dated record of consequential decisions |
 | `prompts.md` | Log of program-related user prompts |
@@ -47,7 +48,8 @@ pick the two devices. Distributed as donationware (Buy Me a Coffee: `pbeens`).
 - Swift: standard Swift API naming; keep CoreAudio code isolated from UI code.
 - Build: `scripts/build-app.sh` is the single entry point; verify with a clean
   build before declaring work done.
-- Version numbers live in `packaging/Info.plist`.
+- Version numbers live in `packaging/Info.plist`. On each release, add a
+  dated entry for the new version at the top of `CHANGELOG.md`.
 - Folder and file names: lowercase kebab-case, except where Swift/SwiftPM
   conventions require otherwise (`Sources/`, `Package.swift`, type names).
 - Website: plain HTML/CSS only, no build step, no external JS frameworks.

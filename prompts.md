@@ -2,6 +2,12 @@
 
 Reverse-chronological log of program-related user prompts. Paraphrased, not a transcript.
 
+## 2026-11-29T22:35
+- **Goal:** Add release notes file.
+- **Summary:** User asked for the conventional release-notes file to be included in the project (a changelog).
+- **Host:** m4-mini
+- **Agent:** Claude Code
+
 ## 2026-11-29T22:30
 - **Goal:** Add images to the website.
 - **Summary:** User added a right-click menu screenshot and asked to include it plus the two menu bar icons on the website, updating the page accordingly.

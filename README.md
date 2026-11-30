@@ -50,6 +50,7 @@ Audio Switcher is free. If you find it useful, you can
 | [`scripts/`](scripts/README.md) | Build scripts |
 | [`exports/`](exports/README.md) | Build output (git-ignored) |
 | [`docs/`](docs/README.md) | Website (GitHub Pages) |
+| [`CHANGELOG.md`](CHANGELOG.md) | Release notes |
 | [`AGENTS.md`](AGENTS.md) | Instructions for contributors and AI agents |
 | [`tasks.md`](tasks.md) · [`decisions.md`](decisions.md) · [`prompts.md`](prompts.md) | Work tracking |
 

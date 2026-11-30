@@ -24,6 +24,7 @@ v1.0.0 is implemented and built; waiting on hands-on testing before the first re
 - None right now.
 
 ## Recently Completed
+- 2026-11-29: Added `CHANGELOG.md` with the 1.0.0 entry.
 - 2026-11-29: Website updated with app icon, menu bar icon explainer, and right-click menu screenshot.
 - 2026-11-29: v1.0.0 implemented: CoreAudio device list/switch (verified switching and restoring on this Mac),
   left/right-click handling, device menus with swap and "not connected" handling, Launch at Login, About and links,
